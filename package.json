@@ -5,6 +5,11 @@
   "repository": "git@github.com:JMPerez/spotify-dedup.git",
   "author": "José M. Pérez <jperez@spotify.com>",
   "license": "MIT",
+  "packageManager": "pnpm@11.1.2",
+  "engines": {
+    "node": ">=22.22.3 <23",
+    "pnpm": ">=11.1.2 <12"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
